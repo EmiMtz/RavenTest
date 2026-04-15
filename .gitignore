@@ -1,0 +1,16 @@
+# macOS
+.DS_Store
+
+# Xcode user files
+xcuserdata/
+*.xcuserstate
+*.xcbkptlist
+
+# Build artifacts
+.build/
+.swift-cache/
+.swiftcache/
+DerivedData/
+
+# SwiftPM
+.swiftpm/
